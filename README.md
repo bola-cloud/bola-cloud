@@ -1,7 +1,7 @@
 # Hi there, I'm Bola Naguib (Bola Ishak) 👋
 ### Senior Full-Stack & DevOps Engineer | Enterprise SaaS, FinTech & Cloud Architect
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-bolaeshaq.wasl--x.com-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://bolaeshaq.wasl-x.com/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-bolaeshaq.wasl--x.com-000000?style=for-the-badge&logo=google-chrome&logoColor=white)](https://bolaeshaq.infinitsmart.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bola-ishak-761000215)
 [![Status](https://img.shields.io/badge/Availability-Open_for_Senior_Remote_Contracts-brightgreen?style=for-the-badge)](#)
 
@@ -40,6 +40,6 @@ Senior Full-Stack & DevOps Engineer with **5+ years of commercial production exp
 ---
 
 ### 📬 Let's Build Something Robust
-- **Portfolio:** [bolaeshaq.wasl-x.com](https://bolaeshaq.wasl-x.com/)
+- **Portfolio:** [bolaeshaq.infinitsmart.com](https://bolaeshaq.infinitsmart.com/)
 - **Email:** Contact directly via Portfolio or LinkedIn
 - **Location / Availability:** Cairo, Egypt / Open for Global Remote Roles (GCC, US, Europe)
